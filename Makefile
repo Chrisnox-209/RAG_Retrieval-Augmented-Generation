@@ -46,15 +46,15 @@ verbose = False
 debug = False
 
 # ### search
-dataset_path_docs = data/datasets/UnansweredQuestions/dataset_docs_public.json
-dataset_path_code = data/datasets/UnansweredQuestions/dataset_code_public.json
+dataset_path_docs = data/datasets/public/UnansweredQuestions/dataset_docs_public.json
+dataset_path_code = data/datasets/public/UnansweredQuestions/dataset_code_public.json
 save_directory_search = data/output/search_results/UnansweredQuestions
 
 # ### moulinette && evaluate
 moulinette_path_docs = data/output/search_results/UnansweredQuestions/dataset_docs_public.json 
 moulinette_path_code = data/output/search_results/UnansweredQuestions/dataset_code_public.json 
-moulinette_dataset_docs = data/datasets/AnsweredQuestions/dataset_docs_public.json
-moulinette_dataset_code = data/datasets/AnsweredQuestions/dataset_code_public.json
+moulinette_dataset_docs = data/datasets/public/AnsweredQuestions/dataset_docs_public.json
+moulinette_dataset_code = data/datasets/public/AnsweredQuestions/dataset_code_public.json
 
 # ### answer
 student_search_results_path_docs = data/output/search_results/UnansweredQuestions/dataset_docs_public.json
